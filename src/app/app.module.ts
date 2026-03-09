@@ -11,6 +11,6 @@ import { AppComponent } from './app.component';
   declarations: [],
   imports: [BrowserModule, IonicModule.forRoot(), AppRoutingModule, AppComponent],
   providers: [{ provide: RouteReuseStrategy, useClass: IonicRouteStrategy }],
-  bootstrap: [AppComponent],
+  bootstrap: [],
 })
 export class AppModule {}
