@@ -13,7 +13,7 @@ import { IonicModule } from '@ionic/angular';
 export class LoginPage {
   username: string = "";
   email: string = "";
-  psw: string = "";
+  psw: string = "hot mes ";
 
   constructor() { }
 
